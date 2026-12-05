@@ -6,13 +6,6 @@ Most of my work lives in private production repositories, with a focus on **Next
 
 ---
 
-### 🌐 Live Product
-
-- **[Link Tiếp (`linktiep.site`)](https://linktiep.site)** — Content paywall & creator monetization platform built with **Next.js 15, React 19, TypeScript, Prisma & PostgreSQL**.  
-  *Includes automated VietQR bank reconciliation, USDT payouts (`viem`), Argon2 + HMAC session security, multi-tier rate limiting, and a Developer REST API.*
-
----
-
 ### 🔧 What I Work On
 
 - **Full-Stack SaaS & Payment Flows** — End-to-end systems from UI/UX to database modeling, atomic wallet/ledger integrity, and webhook reconciliation.
